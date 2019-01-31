@@ -30,7 +30,9 @@ If this is the case, keep on reading, otherwise no need to bother ;)
  - Head to the [Google Developers Console](https://console.developers.google.com/)
  - Create a project by clicking on the project selector (top line, right of Google APIs logo)
  - A popup window lets you select or create a project. Choose 'New Project' at the top right of the window
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/1_create_project.png]]
  - On the next screen, choose a project name and click the "Create" Button
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/2_create_project.png]]
  - The project is created
 
 ## Enable the Google APIs you need
@@ -43,7 +45,9 @@ The next step is to enable the APIs you need.
  - On the [Library Pane](https://console.developers.google.com/apis/library), select your project in the project selector (top row, right of the logo)
  - In the API search field, search for the service name (either 'Gmail' or 'Photos' in our case)
  - A card with the service will appear, click on it
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/3_select_api.png]]
  - On the new page, verify that your project is selected (top) and click the "ENABLE" button
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/4_enable_api.png]]
  - Voilà. The API you selected was enabled.
    - If you need to enable a second API (e.g. you enabled 'Photos' and now want to enable 'Gmail', just do the process again starting from the [Library Pane](https://console.developers.google.com/apis/library) page.
 
