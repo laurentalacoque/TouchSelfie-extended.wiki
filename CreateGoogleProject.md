@@ -56,21 +56,29 @@ We're almost done here. The next step will be to verify that all the wanted API 
 
  - Go to your [Project DashBoard](https://console.developers.google.com/apis/dashboard) and verify that your project is selected (top row, right of the logo)
  - Verify that the API you need are listed in the API list on the bottom of the page
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/5_verify_apis.png]]
 
 All Good? Let's create credentials!
  - Click on the "Credentials" item on the left menu or click on this: [App Credentials](https://console.developers.google.com/apis/credentials)
  - Verify that your project is selected on top
  - Click the "Create Credentials" Button
  - Select 'OAuth client ID' item in the dropdown menu
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/6_create_credentials.png]]
+
  - In the new window, you must configure a 'consent screen', click on the 'configure consent screen' button
  - In the consent screen configuration window, fill anything you think usefull (you'll be the only one to see your consent screen anyways) and click the 'save' button at the bottom of the page
  - Back to the 'Create OAuth client ID' page, in the application type, select 'Other', fill in an application name and click on 'CREATE'
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/10_application_type.png]]
+
  - A popup window confirms that your client id was successfully created. Dismiss it by click on the 'OK' button
- 
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/11_confirm_created.png]]
+
 Phew! Our credentials are created, let's download them!
  - Go to the [Credentials Page](https://console.developers.google.com/apis/credentials)
  - you'll notice a line with the credentials name you just gave
  - click on the small 'download' icon at the right of your credentials
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/12_download_credentials.png]]
+
  - This downloads a small file in your system's download directory
 
 ## Final step: install the credentials in TouchSelfie directory
