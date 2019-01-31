@@ -29,9 +29,9 @@ If this is the case, keep on reading, otherwise no need to bother ;)
 ## Create a new project
  - Head to the [Google Developers Console](https://console.developers.google.com/)
  - Create a project by clicking on the project selector (top line, right of Google APIs logo)
- - A popup window lets you select or create a project. Choose 'New Project' at the top right of the window
+ - A popup window lets you select or create a project. Choose '**New Project**' at the top right of the window
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/1_create_project.png]]
- - On the next screen, choose a project name and click the "Create" Button
+ - On the next screen, choose a project name and click the "**Create**" Button
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/2_create_project.png]]
  - The project is created
 
@@ -46,7 +46,7 @@ The next step is to enable the APIs you need.
  - In the API search field, search for the service name (either 'Gmail' or 'Photos' in our case)
  - A card with the service will appear, click on it
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/3_select_api.png]]
- - On the new page, verify that your project is selected (top) and click the "ENABLE" button
+ - On the new page, verify that your project is selected (top) and click the "**ENABLE**" button
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/4_enable_api.png]]
  - Voilà. The API you selected was enabled.
    - If you need to enable a second API (e.g. you enabled 'Photos' and now want to enable 'Gmail', just do the process again starting from the [Library Pane](https://console.developers.google.com/apis/library) page.
@@ -59,18 +59,20 @@ We're almost done here. The next step will be to verify that all the wanted API 
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/5_verify_apis.png]]
 
 All Good? Let's create credentials!
- - Click on the "Credentials" item on the left menu or click on this: [App Credentials](https://console.developers.google.com/apis/credentials)
+ - Click on the "**Credentials**" item on the left menu or click on this: [App Credentials](https://console.developers.google.com/apis/credentials)
  - Verify that your project is selected on top
- - Click the "Create Credentials" Button
- - Select 'OAuth client ID' item in the dropdown menu
+ - Click the "**Create Credentials**" Button
+ - Select '**OAuth client ID**' item in the dropdown menu
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/6_create_credentials.png]]
 
- - In the new window, you must configure a 'consent screen', click on the 'configure consent screen' button
- - In the consent screen configuration window, fill anything you think usefull (you'll be the only one to see your consent screen anyways) and click the 'save' button at the bottom of the page
- - Back to the 'Create OAuth client ID' page, in the application type, select 'Other', fill in an application name and click on 'CREATE'
+ - In the new window, you must configure a 'consent screen', click on the '**configure consent screen**' button
+ - In the consent screen configuration window, fill anything you think usefull (you'll be the only one to see your consent screen anyways) and click the '**save**' button at the bottom of the page
+[[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/9_content_screen2.png]]
+
+ - Back to the 'Create OAuth client ID' page, in the application type, select '**Other**', fill in an application name and click on '**CREATE**'
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/10_application_type.png]]
 
- - A popup window confirms that your client id was successfully created. Dismiss it by click on the 'OK' button
+ - A popup window confirms that your client id was successfully created. Dismiss it by click on the '**OK**' button
 [[https://github.com/laurentalacoque/TouchSelfie-extended/blob/master/screenshots/wiki/11_confirm_created.png]]
 
 Phew! Our credentials are created, let's download them!
